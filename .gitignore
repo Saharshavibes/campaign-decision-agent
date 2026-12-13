@@ -1,0 +1,44 @@
+# Nested duplicate repository clone (contains nested .git and duplicate dataset/media)
+/hackerrank-orchestrate-december26/
+
+# Intermediate agent trace staging directory and inner archive (packaged inside chat_transcript.zip)
+/agent-trace/
+/agent-trace.zip
+/submission-stage/
+
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.Python
+.venv/
+venv/
+env/
+ENV/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# IDE, OS, and temporary files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+
+# Secrets, credentials, and environment files
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Raw challenge datasets and original media files
+/dataset/

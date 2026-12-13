@@ -1,0 +1,4 @@
+# Standard library only is required for the core deterministic pipeline.
+# Optional packages for enhanced multimodal/LLM mode (not required):
+# google-genai>=1.0.0
+# pillow>=10.0.0
